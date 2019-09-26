@@ -28,6 +28,7 @@ The framework should allow us to customize the app more freely, things that shou
 * title of the app
 * "about" information (containing a custom text)
 * custom language
+* custom constrains: e.g. forcing to use password, constraining number / kind of tokens, constrain if tokens can be manually added, only allowing tokens from a specific source
 
 For better user-experience the customization should be possible via a web page. Ideally a preview of the application is available.
 
