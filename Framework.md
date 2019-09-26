@@ -65,6 +65,6 @@ For better user-experience the customization should be possible via a web page. 
 * how are languages / translations handled
 * how big will the apps be
 * possibility to use android or iOS native UI elements / code
-* is testing supported (/how)
+* is testing supported (and if so how)
     * (J)Unit tests
     * UI tests
