@@ -54,7 +54,7 @@ For better user-experience the customization should be possible via a web page. 
 * maintainer
    * what additional services are offered (e.g. SLAs)
 * what other target devices are supported (e.g. web)
-* how are components ([see](#Customization) integrated
+* how are components ([see](#Customization)) integrated
     * part of core library or through other libraries
     * how are they licensed
 * how are device features (storage, camera) accessed 
