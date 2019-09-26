@@ -9,7 +9,7 @@ The usage of a framework should basically help us with two things:
 
 ## Used components
 
-The following components are used by the apps and must doable with the framework:
+The following components are used by the apps and must be doable with the framework:
 
 * Firebase (for push notifications)
     * reacting to events while the app is not running 
@@ -27,6 +27,7 @@ The framework should allow us to customize the app more freely, things that shou
 * position of screen elements
 * title of the app
 * "about" information (containing a custom text)
+* custom language
 
 For better user-experience the customization should be possible via a web page. Ideally a preview of the application is available.
 
@@ -35,21 +36,35 @@ For better user-experience the customization should be possible via a web page. 
 * programming / template language
     * how is the UI created (e.g. html, xml, css, programing)
     * how common are the languages
-    * 
+* documentation:
+    * tutorials
+    * sample code
+    * articles
+    * installation
+* IDE support for languages:
+    * what IDEs support the framework
+    * syntax highlighting
+    * static code analysis
+    * highlighting
+    * code completion
+    * debugging
 * on the market since when...
 * actively developed
 * license
 * maintainer
+   * what additional services are offered (e.g. SLAs)
 * what other target devices are supported (e.g. web)
 * how are components (see "used components") integrated
     * part of core library or through other libraries
     * how are they licensed
+* how are device features (storage, camera) accessed 
 * what is the expected performance of the apps
     * ahead-of-time-compilation
     * just-in-time-compilation
     * interpreter
+* how are languages / translations handled
 * how big will the apps be
-* possibility to use android or iOS specific UI elements / code
+* possibility to use android or iOS native UI elements / code
 * is testing supported (/how)
     * (J)Unit tests
     * UI tests
