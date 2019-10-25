@@ -15,6 +15,7 @@ The usage of a framework should basically help us with two things:
   * documentation: ++
   * IDE: Android Studio
   * BSD 3-clause
+  * tests: integrated: Unit tests, Widget tests, Integration tests.
 
 * React-Native (Facebook/ Javascript, Typescript, since 2015)
   * Javascript interpreted
@@ -24,6 +25,7 @@ The usage of a framework should basically help us with two things:
   * documentation: +
   * IDE: WebStorm (-)
   * MIT
+  * tests via plugins
 
 * both
   * no template - UI is coded
