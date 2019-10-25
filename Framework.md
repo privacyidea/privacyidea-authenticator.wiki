@@ -7,13 +7,23 @@ The usage of a framework should basically help us with two things:
 
 # Review frameworks
 
-* Flutter (Google/ Dart - "Mixture of Java and JS")
+* Flutter (Google/ Dart - "Mixture of Java and JS", since 2018)
   * code is compiled in byte code (JIT during development, hot reloads)
   * Firebase without problems
+  * Customization via Dart-File /Themes
+  * Languages (Title, About) via JSON file 
+  * documentation: ++
+  * IDE: Android Studio
+  * BSD 3-clause
 
-* React-Native (Facebook/ Javascript, Typescript)
+* React-Native (Facebook/ Javascript, Typescript, since 2015)
   * Javascript interpreted
   * Firebase with plugin, which currently suffers a version change
+  * Customization via kind-of-css
+  * Languages (Title, About) via Plugin with Javascript Object
+  * documentation: +
+  * IDE: WebStorm (-)
+  * MIT
 
 * both
   * no template - UI is coded
