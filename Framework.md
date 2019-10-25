@@ -9,12 +9,16 @@ The usage of a framework should basically help us with two things:
 
 * Flutter (Google/ Dart - "Mixture of Java and JS")
   * code is compiled in byte code (JIT during development, hot reloads)
+  * Firebase without problems
 
 * React-Native (Facebook/ Javascript, Typescript)
   * Javascript interpreted
+  * Firebase with plugin, which currently suffers a version change
 
 * both
   * no template - UI is coded
+  * QR Code via plugins
+  * Secure Storage via plugins: TODO check a bit deeper?
 
 # Requirements
 
