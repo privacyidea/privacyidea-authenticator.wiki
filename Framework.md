@@ -32,6 +32,11 @@ The usage of a framework should basically help us with two things:
   * QR Code via plugins
   * Secure Storage via plugins: TODO check a bit deeper?
 
+## Todos
+
+* Check the Secure Storage handling
+* PoC for style exchange
+
 # Requirements
 
 ## Used components
