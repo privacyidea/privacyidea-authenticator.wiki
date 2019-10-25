@@ -5,6 +5,17 @@ The usage of a framework should basically help us with two things:
 * Make development for iOS and Android simpler (reuse as much code as possible)
 * Customization
 
+# Review frameworks
+
+* Flutter (Google/ Dart - "Mixture of Java and JS")
+  * code is compiled in byte code (JIT during development, hot reloads)
+
+* React-Native (Facebook/ Javascript, Typescript)
+  * Javascript interpreted
+
+* both
+  * no template - UI is coded
+
 # Requirements
 
 ## Used components
